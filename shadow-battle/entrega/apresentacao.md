@@ -494,7 +494,7 @@ A resolução desses problemas envolveu análise do código, testes no navegador
 
 # 13. Utilização de Inteligência Artificial
 
-A Inteligência Artificial foi utilizada como ferramenta de apoio durante o desenvolvimento do projeto.
+A Inteligência Artificial foi utilizada foi o chatgpt como ferramenta de apoio durante o desenvolvimento do projeto.
 
 Sua utilização auxiliou na compreensão dos conceitos de TypeScript e Programação Orientada a Objetos, na análise de erros, na organização de trechos de código e na explicação de funcionalidades.
 
